@@ -139,6 +139,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0877-stone-game](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1260-shift-2d-grid) |
@@ -277,6 +278,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
 | [0888-fair-candy-swap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -321,6 +323,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0884-uncommon-words-from-two-sentences](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1357-apply-discount-every-n-orders) |
@@ -388,6 +391,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [1096-brace-expansion-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -448,6 +452,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0399-evaluate-division](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0399-evaluate-division) |
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
 | [1096-brace-expansion-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1267-count-servers-that-communicate) |
 | [2685-count-the-number-of-complete-components](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2685-count-the-number-of-complete-components) |
@@ -547,6 +552,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | ------- |
 | [0399-evaluate-division](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0399-evaluate-division) |
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -567,6 +573,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0543-diameter-of-binary-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0543-diameter-of-binary-tree) |
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
 | [0897-increasing-order-search-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0897-increasing-order-search-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
