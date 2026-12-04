@@ -422,6 +422,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -680,6 +681,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
