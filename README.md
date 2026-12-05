@@ -29,6 +29,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0628-maximum-product-of-three-numbers](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0877-stone-game) |
+| [0908-smallest-range-i](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0908-smallest-range-i) |
 | [1140-stone-game-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1352-product-of-the-last-k-numbers) |
@@ -138,6 +139,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0867-transpose-matrix](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0888-fair-candy-swap) |
+| [0908-smallest-range-i](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0908-smallest-range-i) |
 | [1140-stone-game-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1207-unique-number-of-occurrences) |
