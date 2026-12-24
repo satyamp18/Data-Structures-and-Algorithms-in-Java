@@ -15,6 +15,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0273-integer-to-english-words](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0273-integer-to-english-words) |
 | [0279-perfect-squares](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0343-integer-break) |
 | [0382-linked-list-random-node](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0382-linked-list-random-node) |
 | [0398-random-pick-index](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0398-random-pick-index) |
@@ -1144,4 +1145,8 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
