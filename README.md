@@ -28,6 +28,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0539-minimum-time-difference](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0539-minimum-time-difference) |
 | [0587-erect-the-fence](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0587-erect-the-fence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0908-smallest-range-i) |
@@ -81,6 +82,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0231-power-of-two](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0268-missing-number) |
 | [0461-hamming-distance](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -478,6 +480,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0279-perfect-squares](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
 | [1096-brace-expansion-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
@@ -605,6 +608,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0332-reconstruct-itinerary](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0332-reconstruct-itinerary) |
 | [0399-evaluate-division](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0399-evaluate-division) |
 | [0543-diameter-of-binary-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0721-accounts-merge) |
 | [0897-increasing-order-search-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0897-increasing-order-search-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1202-smallest-string-with-swaps) |
