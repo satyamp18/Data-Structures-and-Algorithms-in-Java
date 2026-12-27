@@ -75,6 +75,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [3875-construct-uniform-parity-array-i](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -454,6 +455,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -751,6 +753,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [3561-resulting-string-after-adjacent-removals](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
