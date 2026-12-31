@@ -510,6 +510,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 | [0332-reconstruct-itinerary](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0332-reconstruct-itinerary) |
 | [0399-evaluate-division](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0399-evaluate-division) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/2685-count-the-number-of-complete-components) |
