@@ -579,6 +579,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0374-guess-number-higher-or-lower](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0374-guess-number-higher-or-lower) |
@@ -1128,6 +1129,7 @@ A comprehensive repository of Data Structures and Algorithms (DSA) problems impl
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/satyamp18/Data-Structures-and-Algorithms-in-Java/tree/master/0374-guess-number-higher-or-lower) |
 ## Topological Sort
 |  |
